@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Define o conjunto de caracteres como UTF-8 (permite acentuação corretamente) -->
+  <meta charset="UTF-8">
+	<meta name="author" content="Wanderley Lopes Batista">    
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="img/icon.png" type="icon">     
+
+  <!-- Define o título que aparece na aba do navegador -->
+  <title>Portal Pet Shop</title>
+
+  <!-- Importa o arquivo CSS externo para estilizar a página -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Título principal da página -->
+  <header class="topo">
+    <h2>PET HOUSE</h2>
+
+    <!-- Menu de navegação principal -->
+      <nav class="menu">
+        <ul>
+          <!-- Link para a página inicial carregando dentro do frame "principal" -->
+          <li><a href="conteudo.html" >Página Inicial</a></li>
+
+          <!-- Link para a página de cadastro de animais -->
+          <li><a href="cadastro_animais.html" >Cadastro de Animais</a></li>
+
+          <!-- Link fictício para serviços -->
+          <li><a href="#servicos">Serviços</a></li>
+
+          <!-- Link fictício para contato -->
+          <li><a href="#contato">Contato</a></li>
+
+          <li><a href="mercado.html"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" class="bi bi-shop-window" viewBox="0 0 16 16">
+          <path d="M2.97 1.35A1 1 0 0 1 3.73 1h8.54a1 1 0 0 1 .76.35l2.609 3.044A1.5 1.5 0 0 1 16 5.37v.255a2.375 2.375 0 0 1-4.25 1.458A2.37 2.37 0 0 1 9.875 8 2.37 2.37 0 0 1 8 7.083 2.37 2.37 0 0 1 6.125 8a2.37 2.37 0 0 1-1.875-.917A2.375 2.375 0 0 1 0 5.625V5.37a1.5 1.5 0 0 1 .361-.976zm1.78 4.275a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 1 0 2.75 0V5.37a.5.5 0 0 0-.12-.325L12.27 2H3.73L1.12 5.045A.5.5 0 0 0 1 5.37v.255a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0M1.5 8.5A.5.5 0 0 1 2 9v6h12V9a.5.5 0 0 1 1 0v6h.5a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1H1V9a.5.5 0 0 1 .5-.5m2 .5a.5.5 0 0 1 .5.5V13h8V9.5a.5.5 0 0 1 1 0V13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5a.5.5 0 0 1 .5-.5"/>
+          </svg> Mercado</a></li>
+        </ul>
+      </nav>
+  </header>
+  <!-- Banner com imagem externa -->
+  <img id="banner" 
+       src="img/banner.png"
+       alt="Imagem de um cachorro para o banner do Pet Shop">
+
+  <!-- Caixa branca com conteúdo informativo principal -->
+  
+  <main>
+    <section class="cuidados">
+    <!-- Subtítulo da seção -->
+      <h3>🐾 Nossos Cuidados</h3>
+
+      <!-- Parágrafos explicativos -->
+      <p>Oferecemos o melhor para o seu animal de estimação em todas as etapas da vida.
+      Nossos profissionais são treinados em comportamento animal positivo.
+      Utilizamos produtos de higiene dermatologicamente testados.
+      O ambiente é climatizado para garantir o conforto térmico do pet.</p>
+      <p> Venha nos visitar e comprove o nosso padrão de qualidade superior.</p>
+    </section>
+
+    <section class="servicos">
+    <!-- Lista de serviços oferecidos -->
+      <h3 id="servicos">🛁 Serviços Oferecidos</h3>
+      
+      <div class="lista-servicos">
+        <figure class="servico">
+          <img src="img/img1 (1).jpeg" alt="Banho de pet">
+          <figcaption>Banho e Tosa</figcaption>
+        </figure>
+
+        <figure class="servico">
+          <img src="img/img2.jpeg" alt="Veterinario">
+          <figcaption>Consulta Veterinaria</figcaption>
+        </figure>
+
+        <figure class="servico">
+          <img src="img/img3.jpeg" alt="Vacinacao">
+          <figcaption>Vacinação</figcaption>
+        </figure>
+
+        <figure class="servico">
+          <img src="img/img4.jpeg" alt="Hospedagem">
+          <figcaption>Hospedagem</figcaption>
+        </figure>
+
+        <figure class="servico">
+          <img src="img/img5.jpeg" alt="Adestramento">
+          <figcaption>Adestramento</figcaption>
+        </figure>
+      </div>
+
+    </section>
+
+    <section class="horario">
+      <!-- Tabela simples com horários -->
+      <h3>⏰ Horário de Funcionamento</h3>
+      
+      <table class="tabela-horario">
+        <tr>
+          <th>Dia da Semana</th>
+          <th>Horário de Atendimento</th>
+          <th>Observações</th>
+        </tr>
+
+        <tr>
+          <td>Segunda a Sexta</td>
+          <td>08:00 às 18:00</td>
+          <td>Atendimento normal</td>
+        </tr>
+
+        <tr>
+          <td>Sábado</td>
+          <td>08:00 às 14:00</td>
+          <td>Horário reduzido</td>
+        </tr>
+
+        <tr>
+          <td>Domingo</td>
+          <td>Fechado</td>
+          <td>Apenas emergências</td>
+        </tr>
+      </table>
+    </section>
+
+   
+
+<section id="localizacao">
+  <h2>📍 Nossa Localização</h2>
+
+  <div class="container-localizacao">
+
+    <div class="mapa">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3753.5287703513777!2d-43.95623112477583!3d-19.817567381545732!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa68ffffbdae3e9%3A0x48da578acf75fddf!2sProz%20Educa%C3%A7%C3%A3o%20-%20Venda%20Nova!5e0!3m2!1spt-BR!2sbr!4v1772145484777!5m2!1spt-BR!2sbr"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <div class="info-localizacao">
+      <h3>📞 Contato</h3>
+      <p><strong>Endereço:</strong><br>
+      Rua Bernardo Ferreira da Cruz, 52<br>
+      Venda Nova - Belo Horizonte/MG</p>
+
+      <p><strong>Telefone:</strong><br>
+      (31) 3455-1819</p>
+
+      <p><strong>Email:</strong><br>
+      contato@portalpetshop.com</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato">
+      <!-- Formulário simples de contato -->
+      <h2 id="telefone">📩 Fale Conosco</h2>
+      <div class="mensagem">
+        <form action="https://formsubmit.co/danieldonizete12@gmail.com" method="post">
+          <!-- Campo para o nome do cliente -->
+          <label>Nome:</label>
+          <input type="text" id="nome" name="nome">
+
+          <!-- Campo para o e-mail -->
+          <label>Email:</label>
+          <input type="email" name="email" placeholder="seuemail@gmail.com">
+
+          <label>WhatsApp:</label>
+          <input type="tel" name="whatsapp" placeholder="(31) 9xxxx-xxxx">
+
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://seusite.com/obrigado.html">
+
+
+          <!-- Caixa de texto para mensagem -->
+          <label>Mensagem:</label>
+          <textarea name="mensagem" rows="4" cols="40" id="campo-msg"></textarea>
+
+          <!-- Botão de envio -->
+          <button id="btn-enviar" type="submit">Enviar</button>
+
+          <!-- Códigos Unicode (Ícones utilizados:
+            &#x1F43E;  🐾 Pegadas de animal 
+            &#x23F0;   ⏰ Relógio
+            &#x1F4E9;  📩 Envelope com seta -->
+
+            <!-- mailto-->
+
+        </form>
+      </div>
+    
+ </section> <!-- fecha contato corretamente -->
+
+
+
+  </main>
+
+  <!-- Rodapé da página -->
+  <footer id="rodape">
+    <!-- Texto de direitos autorais -->
+    <!-- Teclado Numérico: Alt + 0169  Notebook: Alt Gr + C    --> 
+    <!-- Mapa de Caracteres: Windows + R   Digite: charmap-->
+    <p>© 2026 - Portal Pet Shop | Desenvolvido para fins educacionais</p>
+  </footer>    
+
+</body> 
+</html>
